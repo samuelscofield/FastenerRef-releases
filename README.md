@@ -8,4 +8,4 @@ The Android app (APK) for FastenerRef, an offline engineering reference.
 
 All versions are under [Releases](https://github.com/samuelscofield/FastenerRef-releases/releases).
 
-© Samuel Scofield
+© Threaded Development
